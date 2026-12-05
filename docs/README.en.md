@@ -1,8 +1,8 @@
 ![Better GPT · From prompt to verified work](../assets/hero.png)
 
-[![GitHub Stars](https://img.shields.io/github/stars/Kidding-Ma/better-gpt?label=Stars&logo=github&color=24292f)](https://github.com/Kidding-Ma/better-gpt/stargazers)
-[![GitHub Release](https://img.shields.io/github/v/release/Kidding-Ma/better-gpt?label=Release&color=0969da)](https://github.com/Kidding-Ma/better-gpt/releases/latest)
-[![Docs and examples](https://github.com/Kidding-Ma/better-gpt/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Kidding-Ma/better-gpt/actions/workflows/checks.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/Kidding-Ma/better-gpt?style=flat&label=Stars&logo=github&color=9a6700)](https://github.com/Kidding-Ma/better-gpt/stargazers)
+[![GitHub Release](https://img.shields.io/github/v/release/Kidding-Ma/better-gpt?label=Release&display_name=tag&color=0969da)](https://github.com/Kidding-Ma/better-gpt/releases/latest)
+[![Docs and examples](https://github.com/Kidding-Ma/better-gpt/actions/workflows/checks.yml/badge.svg?branch=main&event=push)](https://github.com/Kidding-Ma/better-gpt/actions/workflows/checks.yml)
 [![MIT License](https://img.shields.io/badge/License-MIT-2da44e)](../LICENSE)
 
 **Give GPT a goal and let it find the context, finish the work, and show the result.**
