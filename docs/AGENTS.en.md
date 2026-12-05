@@ -25,8 +25,10 @@ Ask yourself these questions at each stage.
 
 ## Check before delivery
 
-- Check each part of the original request, then look for bugs by using the result as the user would. Run the normal entry point, inspect the rendered page or a screenshot, or try real data. A script that checks for expected files or strings is only a partial check. Pay particular attention to likely failure points and anything you introduced temporarily, such as placeholders, substitute characters, debug output, or TODOs.
-- Report what you actually checked and how you checked it. State any checks that still matter and were skipped.
+- Use the deliverable as the user would on first receipt. Run it through its normal entry point with real data. Render pages, images, and documents in a browser and inspect screenshots. Text extraction, keyword searches, diff statistics, and string checks can supplement that review.
+- When editing existing work, inspect the previous and updated versions the same way. Check what happened to the images, content, features, and links that worked well. Look for missing parts and new problems. Make each removal deliberate.
+- Assume there is a bug and check the most likely failure points. Pay attention to anything you introduced temporarily, such as placeholders, substitute characters, debug output, or TODOs.
+- Say exactly how you checked the result. Distinguish looking at a screenshot of the homepage from extracting text while skipping the images. Describe a page as reviewed only after using it as the user would. Include screenshots in the report when the work involves a page or interface.
 
 ## Solve difficult problems
 
