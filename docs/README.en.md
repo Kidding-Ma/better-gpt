@@ -1,40 +1,34 @@
-![Better GPT · From prompt to verified work](../assets/hero.png)
+# Better GPT
 
-**Give GPT a goal. Get work you can verify.** Better GPT is a drop-in `AGENTS.md` for the everyday failure modes we saw with GPT-6.2 Astra and Sol. It helps the assistant recover context, choose a promising approach, and finish the authorized work with evidence.
+This is the public version of the global `AGENTS.md` I use today. Copy the whole file or take the section that addresses the problem you are seeing.
 
-**[Quick start](#quick-start)** · **[Download the rules](https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.1/docs/AGENTS.en.md)** · **[Run a comparison](../examples/README.md#english)** · **[Official references](references.md)** · **[简体中文](../README.md)**
+**[Read the full English rules](AGENTS.en.md)** · [Plain text](https://raw.githubusercontent.com/Kidding-Ma/better-gpt/main/docs/AGENTS.en.md) · [简体中文](../README.md)
 
-## Quick start
+## Find the rule you need
 
-Open your project in Codex or Antigravity and paste this into your chat. If the assistant cannot open the link, paste the [English rules](AGENTS.en.md) above the task.
+| What the assistant does | What the rule asks for |
+| --- | --- |
+| Copies a reference but leaves your actual problem unsolved | Identify the outcome you need and use it to decide what to change. [First principles](AGENTS.en.md#first-principles) |
+| Keeps tweaking parameters while the target stays out of reach | Estimate the gap and the ceiling of the current approach, then run a small experiment to locate the cause. [Solve difficult problems](AGENTS.en.md#solve-difficult-problems) |
+| Says it verified the work, but the normal entry point fails | Check the result through its normal entry point and report the actual checks and outcomes. [Check before delivery](AGENTS.en.md#check-before-delivery) |
+| Repeats old experiments when a new chat takes over | Read the project's progress record and resume from the current best result and the approaches already ruled out. [Resume long tasks across chats](AGENTS.en.md#resume-long-tasks-across-chats) |
+
+## Use it
+
+- **Try it once.** Paste the rules above your next task. For ordinary ChatGPT you can also use the short custom instructions. [ChatGPT version](chatgpt.md#english)
+- **Use it for one project.** Save the English rules as `AGENTS.md` in the project root. If the project has one already, merge in the sections you need and keep the project's commands and acceptance criteria.
+- **Set it as a Codex default.** Merge it into `~/.codex/AGENTS.md` or into `AGENTS.md` in your custom `CODEX_HOME`. A non-empty `AGENTS.override.md` takes precedence in the same directory. Start a new session from the project directory and confirm which files loaded. [Codex instruction discovery](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+
+## Try a real repair
+
+Copy the example's `fix` directory into your workspace, add the rules, and give the assistant this task. [Python exercise and checks](../examples/README.md#english)
 
 ```text
-Read this file and follow it for the current task.
-https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.1/docs/AGENTS.en.md
-My goal is [your task]. It is done when [an observable outcome or check].
+Fix the crash in report.py when the input has no successful runs.
+Running python report.py failed-only.json should print {"successful_runs": 0, "average_seconds": null}.
+Also run python -m unittest -v and report the results of both checks.
 ```
 
-To keep it for one project, save the English file as `AGENTS.md` in the project root, or merge the relevant sections into your existing file. For Codex-wide defaults, merge it into `~/.codex/AGENTS.md` or the equivalent file in your `CODEX_HOME`. Check for `AGENTS.override.md` and start a new session from the project directory to confirm which guidance loads. For ordinary ChatGPT, use the [short custom instructions](chatgpt.md#english). [OpenAI · AGENTS.md discovery](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+Check which files changed, whether you can reproduce the two results, and how often you had to intervene. To try it on your own work, run the same task with the same model and starting files, adding Better GPT to one run. [More examples and comparison instructions](../examples/README.md#english)
 
-## What it addresses
-
-The project grew out of two Antigravity conversations reviewing real project work. In one case, the assistant kept trying to select better results from an existing set of candidates. Even an ideal selector fell short of the required gain. A Sol-to-Astra handoff also narrowed an architecture exploration task back to the existing design.
-
-| What we saw | What the rule asks for |
-| --- | --- |
-| Routine clarification and permission to keep going | Recover what you can from project context and proceed on reversible assumptions. |
-| Small tweaks and patching symptoms | Estimate the gap and the attainable gain, then run a cheap experiment that can locate the bottleneck. |
-| New mechanisms dismissed on their first weak prototype | Set a milestone that measures their potential. |
-| Heavy validation and reluctance to offer a promising candidate | Apply project requirements and match the remaining checks to the risk. |
-| Repeated status checks and big context reads | Start from the current record and follow the evidence that can change a decision. |
-| Abstract handoffs, bloated defensive code, and premature delivery | Write for the reader, cover concrete requirements, and verify the original deliverable. |
-
-The [field notes in Chinese](observations.md) give the full set of observations and concrete replacements.
-
-## Try it on work you already do
-
-Use the same model, reasoning setting, workspace snapshot, and task in two fresh sessions. Add Better GPT to one. Check which run produced the requested result, what evidence it left, and how many times you had to steer it. The [comparison kit](../examples/README.md#english) includes a runnable repair, a diagnosis case, and a handoff case.
-
-OpenAI's GPT-6.2 guide describes Astra's tendency to wait for confirmation on ambiguous tasks and offers suggestions for finishing work and writing for the intended reader. The [reference notes](references.md) map those recommendations to the rules here. [OpenAI · Using GPT-6.2](https://developers.openai.com/api/docs/guides/latest-model#prompting-best-practices)
-
-If it helps, star the repo or [share a reproducible case](https://github.com/Kidding-Ma/better-gpt/issues/new?template=behavior-report.md). [Contributing](../CONTRIBUTING.md) · [MIT license](../LICENSE)
+[Field notes in Chinese](observations.md) · [References](references.md) · [Share a reproducible case](../CONTRIBUTING.md) · [MIT license](../LICENSE)

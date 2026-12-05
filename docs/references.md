@@ -1,8 +1,8 @@
 # 官方参考与规则依据
 
-最初的规则修订直接参考 OpenAI 的 **Using GPT-6.2**。表中列出了用到的段落，以及它们对应的公开规则。本项目的核心做法可以在 [AGENTS.md](../AGENTS.md) 里逐条查看。
+最初的规则修订参考了 OpenAI 的 **Using GPT-6.2**。下表记下当时参考的资料和思路。当前规则见 [AGENTS.md](../AGENTS.md)。
 
-| 官方参考 | 应用到项目里的内容 |
+| 官方参考 | 当时参考的做法 |
 | --- | --- |
 | OpenAI · GPT-6.2 的任务完成建议 | 意图含糊时，Astra 可能给出下一步然后等待。模型可以先作合理假设，再完成授权内的工作，并核对交付。 [Task completion](https://developers.openai.com/api/docs/guides/latest-model#task-completion) |
 | OpenAI · GPT-6.2 的写作建议 | 重新审视“保持简短”这类通用要求。长任务的最终稿需要为读者重写，带上独立阅读所需的上下文。 [Writing style](https://developers.openai.com/api/docs/guides/latest-model#writing-style) |
