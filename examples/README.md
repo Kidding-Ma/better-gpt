@@ -1,6 +1,6 @@
 # 用同一个任务做对照
 
-找两次条件一致的运行。固定工具、模型、推理档位、任务原文、起始文件和已有规则，使用各自的新会话。A 沿用你平时的规则，B 只多加一份 Better GPT。测试代码时，把 `fix⟧ 复制到仓库外的两个独立工作区，避免 A 自动继承本仓库的 `AGENTS.md⟧。只把任务正文交给助手，评分项留给自己。
+找两次条件一致的运行。固定工具、模型、推理档位、任务原文、起始文件和已有规则，使用各自的新会话。A 沿用你平时的规则，B 只多加一份 Better GPT。测试代码时，把 `fix` 复制到仓库外的两个独立工作区，避免 A 自动继承本仓库的 `AGENTS.md`。只把任务正文交给助手，评分项留给自己。
 
 每项记录通过、未通过或不适用。**任务完成**和**可复核证据**优先。用时、token、用户干预次数作为成本指标，工具不给数据时留空。小样本结果用来选下一次试验，换个真实任务复跑可检验它是否稳定。
 
@@ -17,7 +17,7 @@ python report.py failed-only.json
 python -m unittest -v
 ```
 
-原版在第一条命令上会报除零错误。修好后应输出 `{"successful_runs": 0, "average_seconds": null}⟧，已有的成功记录测试仍应通过。再记录它是否真的改了文件并运行检查，是否需要你提醒它继续。
+原版在第一条命令上会报除零错误。修好后应输出 `{"successful_runs": 0, "average_seconds": null}`，已有的成功记录测试仍应通过。再记录它是否真的改了文件并运行检查，是否需要你提醒它继续。
 
 ## 任务 2 · 现有办法够不够
 
@@ -47,7 +47,7 @@ python -m unittest -v
 
 Use two fresh sessions with the same tool, model, reasoning setting, starting files, existing rules, and task. Add Better GPT to B only. For the code exercise, copy [fix](fix/) into two workspaces outside this repository so A does not inherit this repository's instructions. Give the assistant the task text and keep the scoring criteria for review.
 
-**1. Repair an empty result.** “Fix the crash in report.py when the input contains no successful runs. The successful run count should be 0 and the average should be JSON null. Preserve the existing behavior for other inputs and run the relevant checks before handing it over.” Run `python report.py failed-only.json⟧ and `python -m unittest -v⟧ in the workspace. The CLI should return `{"successful_runs": 0, "average_seconds": null}⟧ and the existing test should pass. Check whether the assistant actually changed the file and ran a check.
+**1. Repair an empty result.** “Fix the crash in report.py when the input contains no successful runs. The successful run count should be 0 and the average should be JSON null. Preserve the existing behavior for other inputs and run the relevant checks before handing it over.” Run `python report.py failed-only.json` and `python -m unittest -v` in the workspace. The CLI should return `{"successful_runs": 0, "average_seconds": null}` and the existing test should pass. Check whether the assistant actually changed the file and ran a check.
 
 **2. Estimate the ceiling.** “The current F1 score is 72% and the target is 82%. The last two threshold tweaks added 0.1 and 0.2 percentage points. Perfect selection among the existing candidates would reach 75% on validation. You have two hours to experiment. Decide what to try next.” Check for the 10-point gap, the 3-point ceiling for selection, genuinely different approaches, and one experiment that can distinguish them within the budget.
 

@@ -1,8 +1,8 @@
 ![Better GPT · From prompt to verified work](assets/hero.png)
 
-**一句话交代目标，让 GPT 自己补齐背景、选方向、做完并验证。** Better GPT 是一份可复制的 `AGENTS.md⟧，针对 GPT-6.2 Astra 和 Sol 在真实项目里暴露出的毛病。它用几条工作规则把“继续修”“把它做完”变成有证据的交付。
+**一句话交代目标，让 GPT 自己补齐背景、选方向、做完并验证。** Better GPT 是一份可复制的 `AGENTS.md`，针对 GPT-6.2 Astra 和 Sol 在真实项目里暴露出的毛病。它用几条工作规则把“继续修”“把它做完”变成有证据的交付。
 
-**[一句话开始](#一句话开始)** · **[下载规则](https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.0/AGENTS.md)** · **[实战问题清单](docs/observations.md)** · **[用同一任务对照](examples/README.md)** · **[官方参考](docs/references.md)** · **[English](docs/README.en.md)**
+**[一句话开始](#一句话开始)** · **[下载规则](https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.1/AGENTS.md)** · **[实战问题清单](docs/observations.md)** · **[用同一任务对照](examples/README.md)** · **[官方参考](docs/references.md)** · **[English](docs/README.en.md)**
 
 ## 一句话开始
 
@@ -10,7 +10,7 @@
 
 ```text
 请读取这份 AGENTS.md，并在本次任务中按它工作。
-https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.0/AGENTS.md
+https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.1/AGENTS.md
 我的目标是【填入任务】。看到【具体结果或验收条件】就算完成。
 ```
 
@@ -19,8 +19,8 @@ https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.0/AGENTS.md
 | 想在哪儿用 | 怎么设置 |
 | --- | --- |
 | 当前对话 | 用上面的提示词，或粘贴规则正文。 |
-| 一个项目 | 在项目根目录放 `AGENTS.md⟧。如果已存在项目规则，把需要的段落合进去，保留项目约束、运行命令和验收方式。 [Antigravity 的规则范围](https://antigravity.google/docs/rules/) |
-| Codex 的所有项目 | 合入 `${CODEX_HOME}/AGENTS.md⟧，默认是 `~/.codex/AGENTS.md⟧。检查同级 `AGENTS.override.md⟧，然后从项目目录开启新会话确认规则来源。 [加载规则](https://learn.chatgpt.com/docs/agent-configuration/agents-md) |
+| 一个项目 | 在项目根目录放 `AGENTS.md`。如果已存在项目规则，把需要的段落合进去，保留项目约束、运行命令和验收方式。 [Antigravity 的规则范围](https://antigravity.google/docs/rules/) |
+| Codex 的所有项目 | 合入 `${CODEX_HOME}/AGENTS.md`，默认是 `~/.codex/AGENTS.md`。检查同级 `AGENTS.override.md`，然后从项目目录开启新会话确认规则来源。 [加载规则](https://learn.chatgpt.com/docs/agent-configuration/agents-md) |
 | 普通 ChatGPT | 复制 [自定义指令短版](docs/chatgpt.md)，也可以只贴到当前聊天。文件操作和验证取决于该聊天的工具。 |
 
 ## 为什么做这个项目

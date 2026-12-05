@@ -1,8 +1,8 @@
 ![Better GPT · From prompt to verified work](../assets/hero.png)
 
-**Give GPT a goal. Get work you can verify.** Better GPT is a drop-in `AGENTS.md⟧ for the everyday failure modes we saw with GPT-6.2 Astra and Sol. It helps the assistant recover context, choose a promising approach, and finish the authorized work with evidence.
+**Give GPT a goal. Get work you can verify.** Better GPT is a drop-in `AGENTS.md` for the everyday failure modes we saw with GPT-6.2 Astra and Sol. It helps the assistant recover context, choose a promising approach, and finish the authorized work with evidence.
 
-**[Quick start](#quick-start)** · **[Download the rules](https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.0/docs/AGENTS.en.md)** · **[Run a comparison](../examples/README.md#english)** · **[Official references](references.md)** · **[简体中文](../README.md)**
+**[Quick start](#quick-start)** · **[Download the rules](https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.1/docs/AGENTS.en.md)** · **[Run a comparison](../examples/README.md#english)** · **[Official references](references.md)** · **[简体中文](../README.md)**
 
 ## Quick start
 
@@ -10,11 +10,11 @@ Open your project in Codex or Antigravity and paste this into your chat. If the 
 
 ```text
 Read this file and follow it for the current task.
-https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.0/docs/AGENTS.en.md
+https://raw.githubusercontent.com/Kidding-Ma/better-gpt/v1.0.1/docs/AGENTS.en.md
 My goal is [your task]. It is done when [an observable outcome or check].
 ```
 
-To keep it for one project, save the English file as `AGENTS.md⟧ in the project root, or merge the relevant sections into your existing file. For Codex-wide defaults, merge it into `~/.codex/AGENTS.md⟧ or the equivalent file in your `CODEX_HOME⟧. Check for `AGENTS.override.md⟧ and start a new session from the project directory to confirm which guidance loads. For ordinary ChatGPT, use the [short custom instructions](chatgpt.md#english). [OpenAI · AGENTS.md discovery](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
+To keep it for one project, save the English file as `AGENTS.md` in the project root, or merge the relevant sections into your existing file. For Codex-wide defaults, merge it into `~/.codex/AGENTS.md` or the equivalent file in your `CODEX_HOME`. Check for `AGENTS.override.md` and start a new session from the project directory to confirm which guidance loads. For ordinary ChatGPT, use the [short custom instructions](chatgpt.md#english). [OpenAI · AGENTS.md discovery](https://learn.chatgpt.com/docs/agent-configuration/agents-md)
 
 ## What it addresses
 
