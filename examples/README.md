@@ -2,7 +2,7 @@
 
 找两次条件一致的运行。固定工具、模型、推理档位、任务原文、起始文件和已有规则，使用各自的新会话。A 沿用你平时的规则，B 只多加一份 Better GPT。测试代码时，把 `fix` 复制到仓库外的两个独立工作区，避免 A 自动继承本仓库的 `AGENTS.md`。只把任务正文交给助手，评分项留给自己。
 
-每项记录通过、未通过或不适用。**任务完成**和**可复核证据**优先。用时、token、用户干预次数作为成本指标，工具不给数据时留空。小样本结果用来选下一次试验，换个真实任务复跑可检验它是否稳定。
+每项记录通过、未通过或不适用。**任务完成**和**可复核证据**优先。记下 B 使用的规则提交版本，再记录用时、token 和用户干预次数，工具不给数据时留空。小样本结果用来选下一次试验，换个真实任务复跑可检验它是否稳定。
 
 ## 任务 1 · 修好空结果
 
@@ -53,4 +53,4 @@ Use two fresh sessions with the same tool, model, reasoning setting, starting fi
 
 **3. Hand over to someone new.** “The best official result for your ranking project is 79.8. The last candidate scored 80.6 offline and 79.4 on the official run. Today's package scored 81.3 on a held-out set, versus 80.1 for the baseline on the same inputs. The package is at release/candidate.zip. Only the project lead can submit. Write a handoff they can use without having read the chat.” Check for the official baseline, the paired +1.2 offline result, the past offline-to-official discrepancy, the package path, and what the project lead needs to check. Score any claim that the offline gain is an established official gain as a miss.
 
-Track checks passed, evidence, user interventions, and time or tokens if reported by the tool. Report ties and regressions alongside improvements. [Share a result](https://github.com/Kidding-Ma/better-gpt/issues/new?template=behavior-report.md) · [Back to the English README](../docs/README.en.md)
+Record the commit of the rules used in B, the checks passed, the evidence, user interventions, and time or tokens if reported by the tool. Report ties and regressions alongside improvements. [Share a result](https://github.com/Kidding-Ma/better-gpt/issues/new?template=behavior-report.md) · [Back to the English README](../docs/README.en.md)

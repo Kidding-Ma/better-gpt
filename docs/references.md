@@ -15,7 +15,7 @@
 
 ## 实战形成的做法
 
-先估目标差距和方案上限、两轮小进展后尝试不同机制、给新方案设早期里程碑、按风险控制验证规模，以及使用最近的进度记录接手工作，来自两条 Antigravity 对话的复盘。完整现象和触发条件见 [实战问题清单](observations.md)。效果可以在自己的任务上用 [对照方法](../examples/README.md) 检查。
+先定义用户会怎样验收、估算目标差距和方案上限、持续没有明显进展时换方向、用实际证据交付，都来自实战复盘。两轮改动都只有小收益是复盘中的一个例子。可以查看当时的问题和适用的任务写法，再用自己的任务对照效果。 [实战复盘](observations.md) · [对照方法](../examples/README.md)
 
 如果你在直接集成 OpenAI API，GPT-6.2 指南的迁移章节还解释了对话前缀编辑、`instructions` 的位置和 Flex 支持。这些条目对应 Responses API 的集成配置。Better GPT 的文件内容聚焦于助手的工作约定。 [GPT-6.2 Astra migration quickstart](https://developers.openai.com/api/docs/guides/latest-model#gpt-6-2-astra-migration-quickstart)
 
