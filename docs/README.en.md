@@ -1,4 +1,4 @@
-# Better GPT
+![Better GPT · From prompt to verified work](../assets/hero.png)
 
 This is the public version of the global `AGENTS.md` I use today. Copy the whole file or take the section that addresses the problem you are seeing.
 

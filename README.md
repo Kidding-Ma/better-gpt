@@ -1,4 +1,4 @@
-# Better GPT
+![Better GPT · From prompt to verified work](assets/hero.png)
 
 这是我现在使用的全局 `AGENTS.md` 的公开版。可以直接复制全文，也可以把与你遇到的问题相关的一段合进已有规则。
 
